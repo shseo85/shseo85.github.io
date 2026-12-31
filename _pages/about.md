@@ -6,7 +6,7 @@ subtitle: <a href='#'>Senior Researcher, KICT · Domain-Embedded AI Architect</a
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_03.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Email: seunghwanseo@kict.re.kr</p>
