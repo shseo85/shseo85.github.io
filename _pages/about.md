@@ -30,6 +30,11 @@ latest_posts:
   .profile {
     width: 20% !important;
   }
+  .profile img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50% !important;
+}
 }
 </style>
 
