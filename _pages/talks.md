@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Talks
@@ -11,9 +10,9 @@ nav_order: 3
 ## 2026
 
 <div class="row mb-4">
-  <div class="col-sm-4 mb-3">
+  <div class="col-sm-4">
     <img src="{{ '/assets/img/talks/2026_KIITFE.jpg' | relative_url }}"
-         alt="AI and Sensor Data Fusion for Geotechnical Monitoring"
+         alt="AI and Sensor Data Fusion"
          style="width:100%; border:1px solid #ddd; border-radius:4px;">
   </div>
 
@@ -26,12 +25,7 @@ nav_order: 3
 Korea Institute of Information & Telecommunication Facilities Engineering  
 October 13, 2026
 
-This talk explores self-supervised learning and sensor data fusion for intelligent geotechnical monitoring, highlighting two applications at Busan New Port:
-
-- **SSPM (Soft-Ground Settlement Pre-trained Model):** Cross-site settlement prediction using limited early-stage observations.
-- **GM-SIF:** Integration of satellite PS-InSAR measurements and sparse ground settlement observations.
-
-The talk also discusses the potential of pretrained models for geotechnical engineering.
+This talk explores self-supervised learning and sensor data fusion for intelligent geotechnical monitoring, highlighting SSPM and GM-SIF applications at Busan New Port.
 
   </div>
 </div>
@@ -39,9 +33,9 @@ The talk also discusses the potential of pretrained models for geotechnical engi
 ---
 
 <div class="row mb-4">
-  <div class="col-sm-4 mb-3">
+  <div class="col-sm-4">
     <img src="{{ '/assets/img/talks/2026_fomlig.jpg' | relative_url }}"
-         alt="Introduction to Machine Learning and Deep Learning"
+         alt="Introduction to Machine Learning"
          style="width:100%; border:1px solid #ddd; border-radius:4px;">
   </div>
 
@@ -54,14 +48,9 @@ The talk also discusses the potential of pretrained models for geotechnical engi
 Korean Geotechnical Society (KGS), FOMLIG  
 August 26, 2026
 
-A hands-on educational workshop introducing fundamental AI methodologies and their practical applications in geotechnical engineering:
+A hands-on educational workshop covering machine learning, AutoML, artificial neural networks, and recurrent neural networks for geotechnical engineering applications.
 
-- Machine learning and AutoML for pile bearing capacity estimation.
-- Artificial neural networks for engineering prediction.
-- Recurrent neural networks (RNN, LSTM, and GRU) for settlement monitoring.
-- Data leakage, overfitting, physical consistency, and site-wise validation.
-
-*Appointed FOMLIG Council Lecturer for 2026.*
+Appointed FOMLIG Council Lecturer for 2026.
 
   </div>
 </div>
