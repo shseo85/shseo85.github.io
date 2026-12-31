@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Full publication list on Google Scholar
   #<a href="https://scholar.google.com/citations?user=H9j924sAAAAJ&hl=en"
      #target="_blank"
