@@ -60,4 +60,12 @@ At KICT, I apply these methodologies to intelligent geotechnical and infrastruct
   (time-series modeling, domain shift / domain adaptation, deployable prediction pipelines)
 - **Data-driven geotechnics and sensing**: pile capacity estimation, seepage modeling, Raman-based carbonation assessment, DIC-based field measurement
 
+### Education
+- **Ph.D. in Industrial Engineering, 2026**  
+  Yonsei University, Republic of Korea
+- **M.S. in Civil and Environmental Engineering, 2016**  
+  Chuo University, Japan
+- **B.S. in Civil and Environmental Engineering, 2012**  
+  Yeungnam University, Republic of Korea
+
 A curated list is shown below. For the full list, please visit **/publications/** or <a href="https://scholar.google.com/citations?user=H9j924sAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">**Google Scholar**</a>
