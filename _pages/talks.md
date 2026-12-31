@@ -13,7 +13,7 @@ nav_order: 3
   <div class="col-sm-4">
     <img src="{{ '/assets/img/talks/2026_KIITFE.jpg' | relative_url }}"
          alt="AI and Sensor Data Fusion"
-         style="width:75%; height:auto; border:1px solid #ddd; border-radius:4px;">
+         style="width:90%; height:auto; border:1px solid #ddd; border-radius:4px;">
   </div>
 
   <div class="col-sm-8" markdown="1">
@@ -36,7 +36,7 @@ This talk explores self-supervised learning and sensor data fusion for intellige
   <div class="col-sm-4">
     <img src="{{ '/assets/img/talks/2026_fomlig.jpg' | relative_url }}"
          alt="Introduction to Machine Learning"
-         style="width:75%; height:auto; border:1px solid #ddd; border-radius:4px;">
+         style="width:90%; height:auto; border:1px solid #ddd; border-radius:4px;">
   </div>
 
   <div class="col-sm-8" markdown="1">
