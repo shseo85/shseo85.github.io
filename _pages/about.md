@@ -23,7 +23,15 @@ latest_posts:
   enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
+
 ---
+<style>
+@media (min-width: 768px) {
+  .profile {
+    width: 20% !important;
+  }
+}
+</style>
 
 Uncertainty and unreliable data remain major obstacles to deploying AI in safety-critical engineering systems. My research develops uncertainty-aware and interpretable AI frameworks that enable reliable decision-making under imperfect information.
 
