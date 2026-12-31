@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Talks
+title: talks
 permalink: /talks/
 description: Featured talks, invited lectures, and educational workshops.
 nav: true
