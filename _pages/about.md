@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: <a href='#'>Senior Researcher, KICT · Domain-Embedded AI Architect · AI-Civil convergence</a>
 
