@@ -34,6 +34,8 @@ latest_posts:
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 50% !important;
+  box-shadow: none !important;
+  border: none !important;
 }
 }
 </style>
