@@ -17,7 +17,7 @@ ninja.data = [{
             window.location.href = "/publications/";
           },
         },{id: "nav-talks",
-          title: "talks",
+          title: "Talks",
           description: "Featured talks, invited lectures, and educational workshops.",
           section: "Navigation",
           handler: () => {
